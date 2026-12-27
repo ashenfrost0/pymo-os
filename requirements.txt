@@ -1,0 +1,75 @@
+# ═══════════════════════════════════════════════════════════
+# PYMO OS - Python Package Requirements for Phase 1
+# Install with: pip install -r requirements.txt
+# ═══════════════════════════════════════════════════════════
+
+# Core AI and ML
+ollama==0.1.15
+requests==2.31.0
+
+# Database (Phase 7)
+sqlite3
+
+# GUI (Phase 4)
+PyQt6==6.6.1
+PyQt6-sip==13.6.0
+
+# Vision and Image Processing (Phase 5)
+opencv-python==4.8.1.78
+pytesseract==0.3.10
+Pillow==10.0.1
+
+# Speech (Phase 3)
+faster-whisper==0.10.0
+pydub==0.25.1
+
+# Automation (Phase 6)
+pyautogui==0.9.53
+keyboard==0.13.5
+mouse==1.7.4
+pyperclip==1.8.2
+
+# Notifications and System
+playsound==1.2.2
+psutil==5.9.6
+
+# API and Backend (Phase 8 & 11)
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# Web and Data
+beautifulsoup4==4.12.2
+lxml==4.9.3
+pandas==2.1.1
+
+# Scheduling and Time
+APScheduler==3.10.4
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Optional: Future cloud integrations (Phase 8)
+# openai==1.3.0
+# anthropic==0.7.0
+# google-generativeai==0.3.0
+
+# ═══════════════════════════════════════════════════════════
+# Installation Instructions:
+# ═══════════════════════════════════════════════════════════
+# 
+# 1. Open Command Prompt in PYMO_OS folder
+# 2. Run: pip install -r requirements.txt
+# 3. Wait for all packages to install
+# 4. You're ready to go!
+#
+# If any package fails to install:
+# - Make sure Python is installed: python --version
+# - Make sure pip is updated: python -m pip install --upgrade pip
+# - Try installing individual packages: pip install PACKAGE_NAME
+#
+# Note: Some packages like pytesseract need system dependencies
+# We'll handle that in Phase 5 when needed.
+# ═══════════════════════════════════════════════════════════
